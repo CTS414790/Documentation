@@ -1,0 +1,32 @@
+{
+  "name": "slc",
+  "displayName": "slc",
+  "apps": {
+    "maxLend":{
+      "bundleIds": [ "com.slc.maxlend"],
+      "featureSet" : {
+        "images" : true
+      }
+    },
+    "levelUp":{
+      "bundleIds": [ "com.slc.levelUp"],
+      "featureSet" : {
+        "images" : true
+      }
+    },
+    "fastFund":{
+      "bundleIds": [ "com.slc.fastFund"],
+      "featureSet" : {
+        "images" : true
+      }
+    },
+    "helpFul":{
+      "bundleIds": [ "com.slc.helpfulLending"],
+      "featureSet" : {
+        "images" : true
+      }
+    }
+  }
+}
+
+ 

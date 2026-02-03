@@ -1,0 +1,30 @@
+# ios/Podfile
+require_relative '../node_modules/react-native/scripts/react_native_pods'
+
+platform :ios, '16.0'
+
+target 'slc' do
+  config = use_native_modules!   # <- This is now valid
+
+  use_react_native!(
+    :path => config[:reactNativePath],
+    :hermes_enabled => true,
+    :new_arch_enabled => false
+
+  )
+
+  # Firebase pods (modular headers)
+  pod 'Firebase', :modular_headers => true
+  pod 'FirebaseCore', :modular_headers => true
+  pod 'FirebaseMessaging', :modular_headers => true
+  pod 'GoogleUtilities', :modular_headers => true
+  pod 'CocoaAsyncSocket'
+  
+  target 'slcTests' do
+    inherit! :complete
+  end
+
+  post_install do |installer|
+    react_native_post_install(installer, :mac_catalyst_enabled => false)
+  end
+end

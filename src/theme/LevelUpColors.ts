@@ -1,0 +1,343 @@
+const LevelUpColors = {
+  loginSignInTitle: "#ffffff",
+  forgotPassword: "#ffffff",
+  loginAuth:"#ffffff",
+  loginSubTitle:"#ffffff",
+  loaderWelcome:"#ffffff",
+
+  loanDetailsTitle: "#85F2A0",
+  loanDetailsVerticleDivider: "#ffffff",
+  loanDetailsDivider: "#ffffff",
+  loanDeatilsPaidAmt:"#ffffff",
+  loanDeatilsReward:"#ffffff",
+
+
+
+  backToSignIn: "#ffffff",
+  forgotPwd: "#85F2A0",
+  forgotPwdText: "#fff",
+
+  appHeaderBg:"#163840",
+  appHeaderTitle:"#FFFFFF",
+
+  otherStatusTextColor: "#ffffff",
+
+  homeTitle: "#FFFFFF",
+  homeSchPay: "#ffffff",
+  homecharges: "#ffffff",
+  homeSchPay1: "#85f2a0",
+  homePayCount: "#ffffff",
+  homePayCount1: "#85f2a0",
+  homeLowChargeOffPay:"#85f2a0",
+  homeLowChargeOffPayAmt:"#ffffff",
+  homeLowerchargeOffPayment:"#ffffff",
+  progressBarPercentage: "#85f2a0",
+  progressCirBG: "#163840",
+  headerCircle: "#85f2a0",
+
+  paidOffTextColor:"#ffffff",
+
+  loanSchTitle: "#ffffff",
+  loanSchMiddleTitle: "#ffffff",
+  loanDetails: "#ffffff",
+  loanSchNxt: "#ffffff",
+  loanSchAmount: "#ffffff",
+  loanSchAmount1: "#163840",
+  loanSchLeftAmount: "#163840",
+  loanSchData: "#ffffff",
+  loanSchMidBox: "#ffffff",
+  paidLoanAmount: "#ffffff",
+  nextPayment: "#ffffff",
+  loanSchChargeOffMidBox: "#F03D39",
+  loanSchChargeOffBoxBack: "#ffffff",
+  loanSchListPaid: "#163840",
+  loanSchListBG: "#37595B",
+  documentTitle:"#ffffff",
+  documentHeaderTitle:"#ffffff",
+  documentAfterTitleTxt: "#fff",
+  documentAfterTitleTxt1:"#fff",
+  documentsListColor: "#fff",
+  documentAmountTxt:"#fff",
+  documentsIconKeyListColor: "#fff",
+
+  howItWorkTitle: '#ffffff',
+  howItWorkSubTitle: '#ffffff',
+  howItWorksSubPara:"#FFFFFF",
+  howItWorksSubHeader:"#FFFFFF",
+  howItWorksHeader:"#FFFFFF",
+  howItWorkBox: '#ffffff',
+  numColor: '#183b42',
+  faqTitle:'#ffffff',
+
+  rewardWhite:"#FFFFFF",
+  rewardsTitle:"#ffffff",
+  rewardsTitleDivder:"#ffffff",
+  rewardsTitle1:"#FFFFFF",
+  rewardsLevel:"#FFFFFF",
+  Level:"#FFFFFF",
+  Level1:"#4ab678",
+  Level2:"#c5c4c4",
+  Level3:"#cfaf56",
+  Level4:"#666565",
+  rewardLoan:"#ffffff",
+  rewardText:"#FFFFFF",
+  rewardSubText:"#ffffff",
+  rewardsListBG:"#163840",
+  rewardsBdClr:"#85F2A0",
+  rewardsLevel1Clr:"#50BF80",
+  rewardsSilverClr:"#CCCBCB",
+  rewardsGoldClr:"#D5B958",
+  rewardsPlatinumClr:"#717070",
+
+  loanSchListBox: "#85f2a0",
+  loanSchListBorder: "#85f2a0",
+  loanSchPaidNum: "#ffffff",
+  loanSchNum: "#183b42",
+  loanSchChargeOffExtraText: "#fff",
+  loanSchChargeOffRed: "transparent",
+  loanSchListNextNum: "#85f2a0",
+
+
+
+
+  emailSwitchText: '#1E4547',
+  myPreferenceMarketingHeading: '#1E4547',
+
+  paymentDetailsText: "#ffffff",
+  paymentDetailsTextSubTitle: "#ffffff",
+  paymentDetailsValue: '#fff',
+
+
+
+  paymentMethodBoxBg: "#85f2a0",
+  paymentMethodBoxText: "#ffffff",
+  paymentMethodBoxValue: "#1e4547",
+  paymentMethodBoxPayText: "#1e4547",
+  paymentMethodCancel: "#85f2a0",
+  delinquencySelectListValue: "#ffffff",
+  delinquencySelectListValueTitle: "#85f2a0",
+  delinquencyMinPaymentValue: "#ffffff",
+
+
+  paymentMethodNumBox: "#85f2a0",
+  paymentMethodTitleActive: "#ffffff",
+  achPaymentAmountTitle:  "#ffffff",
+  delinquencySelectListTitle: "#ffffff",
+
+  paymentMethodTitleInactive: "#ffffff",
+  paymentMethodCirText: "#FFFFFF",
+  paymentMethodInactiveDivider: "#ffffff",
+  delinquencyPayOffContinueView: "#ffffff",
+  delinquencyPayOffDivider: "#ffffff",
+
+  PayOffLoanHeader: "#ffffff",
+  paymentMethodCirTextActive: "#1e4547",
+  paymentMethodInactiveBoxBg: "#38595C",
+  paymentMethodInactiveBoxText: "#ffffff",
+  paymentMethodSelectOption: '#ffffff',
+  paymentMethodSelectOptionInner: "#1e4547",
+  paymentMethodTitle:'#ffffff',
+
+  paymentTypeExpandBoxBorder: "#ffffff",
+  reviewDivider: "#1e4547",
+  reviewDivider1: "#ffffff",
+
+  paymentTypeExpandText: "#ffffff",
+  delinquencyPaymentTypeExpandText: "#ffffff",
+
+  paymentTypeExpandText1: "#ffffff",
+  checkboxText:"#1e4547",
+  paymentTypeMoreText: "#ffffff",
+  paymentDateNumberText:"#ffffff",
+  paymentDateDivider:"#ffffff",
+  paymentTypeExpandData: "#FFFFFF",
+  paymentTypeExpandTotalValue:"#1e4547",
+  paymentTypeExpandBoxBG: "#1e4547",
+  paymentTypeExpandSelect: "#ffffff",
+  paymentTypeExpandSelectBG: "#38595C",
+  paymentTypeSelectInactive: "transparent",
+  paymentTypeDoller: "#1e4547",
+  paymentTypePlusTextInput: "transparent",
+  paymentTypePlusTextInputBG: "#ffffff",
+  paymentTypePlusTextInputPlaceHolder: "#1e4547",
+  paymentTypeSelectText: "#FFFFFF",
+  paymentTypeSelectInactiveBG: "#38595C",
+  paymentTypeNextModalText: "#1e4547",
+  paymentTypeNextModalBG: "#ffffff",
+  paymentAmountHeaderBG: "#38595C",
+  paymentAmountHeaderExpendBG: "#ffffff",
+  paymentTypeNextModalBGLower: "#ffffff",
+  reviewUpperBox: "#ffffff",
+  reviewLowerBox: "#ffffff",
+  seeOffColor: "#1e4547",
+  stayInform: '#7DB5C7',
+  closeButtonColor:  "#1e4547",
+  paymentTypeModalValue: "#1e4547",
+  paymentTypeModalValuewhite: "#ffffff",
+  paymentTypeNextExpandBG: "transparent",
+  paymentTypeNextExpandText: "#fff",
+  paymentTypeNextExpandTextReview: "#1e4547",
+  paymentTypeLoanAmt: "#1e4547",
+  paymentTypeTotalAmt: "#1e4547",
+  paymentTypeNextText: "#1e4547",
+  paymentTypeNextExpandTextFee: "#ffffff",
+  paymentTypeNextExpandTextFeeReview: "#1e4547",
+  paymentTypePayOffCon: "#38595C",
+  paymentTypeNextModaAmountlBG: '#ffffff',
+  paymentTypeSelectExpandDivider: "#ffffff",
+  paymentTypeSelectList: "#ffffff",
+  paymentTypePayoffValue: "#ffffff",
+  paymentTypeOtherAmnPay: "#fff",
+
+
+
+
+
+  paymentDateInactiveBoxBG: "#38595C",
+  paymentDateactiveBoxBG:"#ffffff",
+  paymentDateInactiveBoxText: "#ffffff",
+  paymentDateactiveBoxText: "#163840",
+  paymentDateActiveBoxBG: "transparent",
+
+  paymentReviewPlusAmount: "#1e4547",
+  paymentAmountTitle: "#85f2a0",
+  paymentReviewPlusBorder: "#ffffff",
+  paymentReviewBoxBorder: "#1e4547",
+  paymentTypePlusSign:"#ffffff",
+  paymentStaticTextOne: "#ffffff",
+
+  paymentChargeOffMiss: "#ffffff",
+  paymentChargeOffDetailsBG: "transparent",
+  paymentChargeOffSelectBG: "#38595C",
+  paymentChargeOffACHSelectBG: "#ffffff",
+  paymentChargeOffSelectBorder: "#ffffff",
+  paymentChargeOffSelectExpandBG: "#1e4547",
+  paymentChargeOffSelectExpandBorder: "#ffffff",
+  paymentChargeOffSelectMiddleBorder: "#ffffff",
+  paymentChargeOffPayments:"#ffffff",
+
+
+  paymentTypeChargeOffInactiveSelectBG: "#38595C",
+  paymentTypeChargeOffInactiveSelectBGDate: "#38595C",
+  paymentTypeChargeOffInactiveSelectText: "#ffffff",
+  paymentTypeChargeOffDoller: "#1e4547",
+  paymentTypeChargeOffExpandText: "#ffffff",
+  paymentAmountHeaderTitle: "#1e4547",
+
+  delinquencyMinPayment: "#fff",
+  delinquencyMinTotalPaymentValue: "#ffffff",
+  delinquencyMinPaymentCancel: "#85f2a0",
+
+  paymentChargeOffSelectBottomBorder: "transparent",
+  paymentChargeOffSelectBoxBorder: "#ffffff",
+  paymentChargeOffMultiPaymentData: "#fff",
+  paymentChargeOffScheduleText: "#ffffff",
+  paymentChargeOffMultiContinueText: "#85f2a0",
+  paymentChargeOffMultiContinueTotal: "#ffffff",
+  paymentChargeOffReviewBoxColor: "#85f2a0",
+  paymentChargeOffReviewTitle:'#ffffff',
+  paymentChargeOffAmtText:"#1e4547",
+  paymentChargeOffTotalPayText:"#1e4547",
+  paymentChargeOffReviewSubTitle:'#fff',
+  paymentChargeOffMultiReviewBorderColor: "#85f2a0",
+  paymentChargeOffTotalPay: "#1e4547",
+  paymentChargeOffFeeSavings: "#ffffff",
+  paymentChargeOffPayOffContinue: "#ffffff",
+  paymentChargeOffPayOffConBG: "#38595C",
+  delinquencyMinPaymentContinueView: "#38595C",
+
+  paymentChargeOffPayOffBG: "#38595C",
+  paymentChargeOffReviewPayOffText: "#1e4547",
+  paymentChargeOffReviewCurBal: "#1e4547",
+  paymentChargeOffReviewPayOff: "#1e4547",
+  paymentChargeOffReviewPayOffVal: "#1e4547",
+  paymentChargeOffReviewPayOffValFee: "#1e4547",
+  paymentReviewBorderBoth: "#85f2a0",
+  paymentReviewMultiPayBorder: "transparent",
+
+
+
+  paymentAmountChargeOffDiscription: '#ffffff',
+  paymentAmountChargeOffPayOfLoan: "#1e4547",
+  paymentChargeOffTextColor: "#1e4547",
+  borderColor:'#2b7a52',
+  paymentAmountChargeOffCurrentAndEstimateTitle: '#ffffff',
+  paymentAmountChargeOffCurrentAndEstimateTitleOrange:"#1e4547",
+  paymentAmountChargeOffTextInputPlaceholder: "#1e4547",
+
+
+  paymentChargeOffDateFormat: "#ffffff",
+  paymentChargeOffDateActiveBG: "#85f2a0",
+  paymentChargeOffMultiDateAmount: "#ffffff",
+  paymentChargeOffModalBacground: "#ffffff",
+
+  paymentChargeOffMultiReviewText: "#1e4547",
+  paymentChargeOffMultiReviewPayment: "#85f2a0",
+  paymentChargeOffMultiReviewBG: "#ffffff",
+  paymentChargeOffMultiThankBG: "#ffffff",
+  paymentChargeOffMultiReviewBoxText: "#1e4547",
+  paymentChargeOffMultiThanksPay: "#1e4547",
+  paymentChargeOffMultiAch: "#1e4547",
+  paymentChargeOffMultiText: "#1e4547",
+  paymentChargeOffMultiPaymentReviewBoxText: "#1e4547",
+  paymentChargeOffMultiReviewBoxAmount: "#1e4547",
+  paymentChargeOffMultiReviewAmount: "#1e4547",
+  paymentChargeOffMultiReviewAuth: "#000000",
+
+
+
+  paymentChargeOffMultiThanksBG: "#85f2a0",
+  thanksYouConfirmation:"#ffffff",
+  paymentChargeOffDebitState: "#ffffff",
+  paymentChargeOffPlaceHolder: "#1e4547",
+
+ 
+  errorTitle:"#85F2A0",
+  errorText: "#ffffff",
+
+
+  menuBG: "#163840",
+  menuDivider:"#ffffff",
+  menuInnerItemTitle: "#fff",
+
+ 
+  docListBoxBorder: "#85f2a0",
+docListBox: "#85f2a0",
+
+  appPreferenceColor : "#ffffff",
+  appPreferenceSubColor : "#ffffff",
+  pickPreferenceColor: "#ffffff",
+  appPreferenceSubTitle:"#ffffff",
+  dividerColor : "#ffffff",
+  dividerColor2 : "#1e4547",
+  dividerColor3 : "#ffffff",
+  white: "#ffffff",
+  preferenceText: "#ffffff",
+  homeText: "#ffffff",
+  loanScheduleText:"#ffffff",
+  black: "#000000",
+  red: "#F03D39",
+  yellow: "#F89C00",
+  green:{
+    50: "#26cc61",
+    100: "#3a8453",
+    150: "#4eba66",
+    900: '#296653',
+    1000: '#5FBE5F'
+  },
+  grey:{
+    50:'#D3D3D3',
+    100:"#808080",
+    150: "#e0e0e0",
+    200:"#B4B4B4",
+    250:"#a7a8a7"
+  },
+  bgColor:'#2a7954',   //#2b7a52
+  blue:{
+    50:"#02a2d0",
+    100:"#00B4EA"
+  },
+  modalCancel:"#1e4547"
+};
+
+export default LevelUpColors;

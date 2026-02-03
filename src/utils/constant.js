@@ -1,0 +1,10 @@
+export const maxlendMerchantId = '57511';
+export const levelUpMerchantId = '47600';
+export const fastFundMerchantId = '57512';
+export const helpFulMerchantId = '57513';
+export const maxlendBundleId = 'com.slc.maxlend';
+export const levelUpBundleId = 'com.slc.levelUp';
+export const fastFundBundleId = 'com.slc.fastFund';
+export const helpFulBundleId = 'com.slc.helpfulLending';
+export const logoutType = 1;
+export const idleTime = 900;

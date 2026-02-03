@@ -1,0 +1,4 @@
+/* eslint-disable prettier/prettier */
+export const NOTIFICATION_BADGE_DATA = 'NOTIFICATION_BADGE_DATA';
+export const NOTIFICATION_DATA = 'NOTIFICATION_DATA';
+export const NOTIFICATION_UI_SHOW = 'NOTIFICATION_UI_SHOW';

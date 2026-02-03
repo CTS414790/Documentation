@@ -1,0 +1,190 @@
+{
+  "project_info": {
+    "project_number": "986757695212",
+    "project_id": "maxlend",
+    "storage_bucket": "maxlend.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:986757695212:android:afd9d0268af0bfd8b287c9",
+        "android_client_info": {
+          "package_name": "com.slc.fastFund"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "986757695212-bp2sfvfa732u1llst56al5lhott0n6s7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAU0iPMqvKUm18GySX7zV53C5p65FWl8pE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "986757695212-bp2sfvfa732u1llst56al5lhott0n6s7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "986757695212-1hjkaovr4defso5as68j73r35sms992n.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.slc.fastFundSLCQA"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:986757695212:android:bf023040c02f69dbb287c9",
+        "android_client_info": {
+          "package_name": "com.slc.helpfulLending"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "986757695212-bp2sfvfa732u1llst56al5lhott0n6s7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAU0iPMqvKUm18GySX7zV53C5p65FWl8pE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "986757695212-bp2sfvfa732u1llst56al5lhott0n6s7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "986757695212-1hjkaovr4defso5as68j73r35sms992n.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.slc.fastFundSLCQA"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:986757695212:android:94ec4bae1fb71b84b287c9",
+        "android_client_info": {
+          "package_name": "com.slc.levelUp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "986757695212-bp2sfvfa732u1llst56al5lhott0n6s7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAU0iPMqvKUm18GySX7zV53C5p65FWl8pE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "986757695212-bp2sfvfa732u1llst56al5lhott0n6s7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "986757695212-1hjkaovr4defso5as68j73r35sms992n.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.slc.fastFundSLCQA"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:986757695212:android:9a8a81afbfc771d9b287c9",
+        "android_client_info": {
+          "package_name": "com.slc.maxlend"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "986757695212-bp2sfvfa732u1llst56al5lhott0n6s7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAU0iPMqvKUm18GySX7zV53C5p65FWl8pE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "986757695212-bp2sfvfa732u1llst56al5lhott0n6s7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "986757695212-1hjkaovr4defso5as68j73r35sms992n.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.slc.fastFundSLCQA"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:986757695212:android:911ba509fb1d1920b287c9",
+        "android_client_info": {
+          "package_name": "com.slcmaxlend"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "986757695212-bp2sfvfa732u1llst56al5lhott0n6s7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAU0iPMqvKUm18GySX7zV53C5p65FWl8pE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "986757695212-bp2sfvfa732u1llst56al5lhott0n6s7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "986757695212-1hjkaovr4defso5as68j73r35sms992n.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.slc.fastFundSLCQA"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
